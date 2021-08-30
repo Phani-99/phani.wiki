@@ -1,0 +1,1 @@
+![sc6](https://user-images.githubusercontent.com/89666336/131407631-12621298-ec39-4940-a9ae-204909ddae0b.PNG)
