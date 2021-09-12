@@ -19,6 +19,9 @@ Here the two players will play the game if player win he will get one point othe
 ![output](https://user-images.githubusercontent.com/89666336/133004015-16c5ebe5-f4a9-4066-871c-78f68680aa73.PNG)
 The out put of the game.
 
+![output2](https://user-images.githubusercontent.com/89666336/133004047-7a1b91ca-81ae-4428-a5a2-bb775c118455.PNG)
+
+
 
 
 
