@@ -17,17 +17,14 @@ Here the two players will play the game if player win he will get one point othe
 ![rock6](https://user-images.githubusercontent.com/89666336/133003995-70e667c7-40da-47cd-900b-da953bc8f1e8.PNG)
 
 
-![icp1](https://user-images.githubusercontent.com/89666336/133004100-7f754fd2-7df6-423f-94f4-e995cd9b573c.PNG)
-
-
-
-![icp1](https://user-images.githubusercontent.com/89666336/133004100-7f754fd2-7df6-423f-94f4-e995cd9b573c.PNG)
-
-
 ![output](https://user-images.githubusercontent.com/89666336/133004015-16c5ebe5-f4a9-4066-871c-78f68680aa73.PNG)
 The out put of the game.
 
 ![output2](https://user-images.githubusercontent.com/89666336/133004047-7a1b91ca-81ae-4428-a5a2-bb775c118455.PNG)
+
+
+
+
 
 
 
