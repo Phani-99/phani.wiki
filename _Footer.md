@@ -10,5 +10,6 @@ Here we started script in this we created three things that is message, points, 
 In this we have two players, player and computer, the player will be you and computer is other player, If you select one number the computer will select randomly one number.
 
 ![rock4](https://user-images.githubusercontent.com/89666336/133003669-438fae8f-af6e-4a77-a681-56fc282f7a1d.PNG)
+Here the two players will play the game if player win he will get one point otherwise computer will get one point.
 
 
