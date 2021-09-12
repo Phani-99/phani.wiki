@@ -30,6 +30,8 @@ The second task code begins here.
 
 ![icp3](https://user-images.githubusercontent.com/89666336/133004473-5256be3b-a4d7-4660-a7e7-c576fa757adf.PNG)
 
+![icp4](https://user-images.githubusercontent.com/89666336/133004496-e7f2c5e9-f0df-454f-8524-edee1c168351.PNG)
+The out put of task is shown in the above image.
 
 
 
