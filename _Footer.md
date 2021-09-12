@@ -14,6 +14,9 @@ Here the two players will play the game if player win he will get one point othe
 
 ![rock5](https://user-images.githubusercontent.com/89666336/133003966-4a74187a-1db8-44f9-a9ae-2c81448629b1.PNG)
 
+![rock6](https://user-images.githubusercontent.com/89666336/133003995-70e667c7-40da-47cd-900b-da953bc8f1e8.PNG)
+
+
 
 
 
