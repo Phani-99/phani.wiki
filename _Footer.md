@@ -7,4 +7,5 @@ First we will start with body there we use three buttons rock, paper, and scisso
 Here we started script in this we created three things that is message, points, and winner score.
 
 ![rock3](https://user-images.githubusercontent.com/89666336/133003528-9b17921b-44cb-4f6d-b90d-b35803aa6b37.PNG)
+In this we have two players, player and computer, the player will be you and computer is other player, If you select one number the computer will select randomly one number.
 
