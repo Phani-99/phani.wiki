@@ -4,4 +4,4 @@ First we will start with body there we use three buttons rock, paper, and scisso
 
 ![rock2](https://user-images.githubusercontent.com/89666336/133003338-5a175f77-1614-441e-bbcb-a532ffd888d1.PNG)
 
-Here we started script in this we created three things that is message, points, and winner score
+Here we started script in this we created three things that is message, points, and winner score.
