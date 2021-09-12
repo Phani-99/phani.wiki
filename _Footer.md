@@ -12,6 +12,9 @@ In this we have two players, player and computer, the player will be you and com
 ![rock4](https://user-images.githubusercontent.com/89666336/133003669-438fae8f-af6e-4a77-a681-56fc282f7a1d.PNG)
 Here the two players will play the game if player win he will get one point otherwise computer will get one point.
 
+![rock5](https://user-images.githubusercontent.com/89666336/133003966-4a74187a-1db8-44f9-a9ae-2c81448629b1.PNG)
+
+
 
 
 
