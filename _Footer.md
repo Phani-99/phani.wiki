@@ -26,6 +26,9 @@ The out put of the game.
 The second task code begins here.
 ![icp1](https://user-images.githubusercontent.com/89666336/133004100-7f754fd2-7df6-423f-94f4-e995cd9b573c.PNG)
 
+![icp2](https://user-images.githubusercontent.com/89666336/133004401-0911071b-6457-46f1-8f49-acfe41d5657b.PNG)
+
+
 
 
 
