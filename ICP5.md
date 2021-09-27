@@ -4,4 +4,8 @@ This is the starting code of TODO List and count down timer. The below screensho
 
 This shows the output of the Todo list and count down timer. Here we have both the tasks are in same page .We have created the TODOLIST and COUNTDOWN TIMER in the same task.
 
-![ICP5 2](https://user-images.githubusercontent.com/89666336/134911352-b614412b-430a-4519-b7e0-8e350bb24589.PNG)    
+![ICP5 2](https://user-images.githubusercontent.com/89666336/134911352-b614412b-430a-4519-b7e0-8e350bb24589.PNG)
+
+Here we can add the number of folders to the todo list and we can delete the folder from the list. and right we have timer and the output of the code is shown in the below screenshot.
+
+![ICP5 3](https://user-images.githubusercontent.com/89666336/134912571-dbdac413-0480-4bf5-ae2a-ccd5d760aea2.PNG)    
